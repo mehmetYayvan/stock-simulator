@@ -5,6 +5,7 @@ setup(
     version="1.0.0",
     description="Simulate historical stock investments",
     author="Your Name",
+    license="LicenseRef-MITNC-1.0",
     packages=find_packages(),
     package_dir={"": "."},
     py_modules=["src.cli", "src.fetcher", "src.simulator"],
